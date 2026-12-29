@@ -1,5 +1,7 @@
 # EMPAS: Evolutionary Mixed-Precision Architecture Search
 
+**Case study:** [precisionmechanism.dev/projects/empas](https://precisionmechanism.dev/projects/empas)
+
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python) ![PyTorch](https://img.shields.io/badge/PyTorch-2.9.1-red?logo=pytorch) ![Transformers](https://img.shields.io/badge/HuggingFace-4.57.3-yellow?logo=huggingface) ![CUDA](https://img.shields.io/badge/NVIDIA-CUDA%2012.8-green?logo=nvidia) ![Tests](https://img.shields.io/badge/Tests-74/74-brightgreen) ![Status](https://img.shields.io/badge/Status-Stabilized%20at%20Phase%206-brightgreen)
 
 ## Executive Summary
